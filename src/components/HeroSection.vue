@@ -162,7 +162,7 @@ onUnmounted(() => {
 
             <a
               href="#cara-kerja"
-              class="inline-flex items-center justify-center px-6 py-3.5 rounded-md border border-[#B5473A] bg-[#B5473A] hover:bg-[#97392E] text-[#FAF6EE] font-semibold text-base transition-colors"
+              class="inline-flex items-center justify-center px-6 py-3.5 rounded-md border border-[#FAF6EE]/45 bg-[#233833]/60 hover:bg-[#233833] hover:border-[#D4A24C] text-[#FAF6EE] hover:text-[#D4A24C] font-semibold text-base transition-colors"
             >
               Lihat Cara Kerja
             </a>
@@ -233,73 +233,82 @@ onUnmounted(() => {
               />
             </svg>
 
-            <!-- Header kartu pola -->
-            <div class="relative z-10 flex items-center justify-between pb-4 border-b border-dashed border-[#857F72]/40">
-              <div class="flex items-center gap-2.5">
-                <span class="w-9 h-9 rounded-md bg-[#2F4A44] text-[#D4A24C] flex items-center justify-center">
-                  <SewingIcons name="pattern" size-class="w-5 h-5" />
-                </span>
-                <div>
-                  <p class="font-heading font-bold text-base text-[#232321]">Kartu Pola Pesanan</p>
-                  <p class="text-xs text-[#857F72]">Contoh spesifikasi ukuran custom</p>
-                </div>
+            <!-- Header kartu pola: clean & editorial -->
+            <div class="relative z-10 flex items-start justify-between gap-4 pb-5 border-b border-dashed border-[#857F72]/35">
+              <div>
+                <p class="text-[11px] font-medium tracking-wide text-[#857F72]">
+                  Kartu Pola · #SJL-0418
+                </p>
+                <p class="font-heading text-xl font-bold text-[#232321] mt-0.5 leading-snug">
+                  Kemeja Linen Custom
+                </p>
               </div>
-              <span class="text-xs font-semibold px-2.5 py-1 rounded bg-[#2F4A44]/10 text-[#2F4A44]">
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-[#2F4A44]/10 text-[#2F4A44] shrink-0">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#2F4A44]" aria-hidden="true"></span>
                 Siap Jahit
               </span>
             </div>
 
-            <!-- Ilustrasi garis pola pakaian + detail ukuran -->
-            <div class="relative z-10 my-5 grid grid-cols-12 gap-4 items-center">
-              <div class="col-span-5 flex items-center justify-center bg-[#FAF6EE] rounded-md p-3 border border-[#857F72]/30">
+            <!-- Tengah: Blueprint pola modern + metrik ukuran bersih 2x2 -->
+            <div class="relative z-10 my-6 grid grid-cols-12 gap-5 items-center">
+              <!-- Siluet pola di atas kertas pola titik halus -->
+              <div
+                class="col-span-5 flex items-center justify-center rounded-md py-4 px-2 border border-[#857F72]/20"
+                style="background-image: radial-gradient(rgba(133, 127, 114, 0.22) 1px, transparent 1px); background-size: 12px 12px;"
+              >
                 <svg
                   viewBox="0 0 120 140"
-                  class="w-full max-w-[110px] h-auto text-[#2F4A44]"
+                  class="w-full max-w-[104px] h-auto text-[#2F4A44]"
                   fill="none"
                   stroke="currentColor"
-                  stroke-width="1.6"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
                   aria-label="Ilustrasi pola kemeja custom dengan garis ukur"
                 >
-                  <path d="M42 18 L60 28 L78 18 L104 32 L96 54 L84 48 L84 124 L36 124 L36 48 L24 54 L16 32 Z" />
-                  <path d="M60 28 L60 124" stroke-dasharray="3 3" stroke="#D4A24C" />
+                  <path d="M42 18 L60 27 L78 18 L104 32 L96 54 L84 48 L84 124 L36 124 L36 48 L24 54 L16 32 Z" />
+                  <path d="M60 27 L60 124" stroke-dasharray="3 3" stroke="#D4A24C" />
                   <path d="M36 62 L84 62" stroke-dasharray="3 3" stroke="#B5473A" />
-                  <circle cx="60" cy="48" r="1.5" fill="#D4A24C" stroke="none" />
-                  <circle cx="60" cy="68" r="1.5" fill="#D4A24C" stroke="none" />
-                  <circle cx="60" cy="88" r="1.5" fill="#D4A24C" stroke="none" />
+                  <circle cx="60" cy="48" r="1.4" fill="#D4A24C" stroke="none" />
+                  <circle cx="60" cy="68" r="1.4" fill="#D4A24C" stroke="none" />
+                  <circle cx="60" cy="88" r="1.4" fill="#D4A24C" stroke="none" />
                 </svg>
               </div>
 
-              <div class="col-span-7 space-y-2.5 text-sm">
-                <div class="flex justify-between border-b border-dashed border-[#857F72]/35 pb-1.5">
-                  <span class="text-[#857F72]">Model</span>
-                  <span class="font-semibold text-[#232321]">Kemeja Linen</span>
+              <!-- Grid ukuran 2x2 modern -->
+              <div class="col-span-7 grid grid-cols-2 gap-x-4 gap-y-4">
+                <div class="border-l-2 border-[#D4A24C] pl-3">
+                  <p class="text-[11px] text-[#857F72]">Lingkar Dada</p>
+                  <p class="font-heading text-lg font-bold text-[#232321] tabular-nums mt-0.5">102 cm</p>
                 </div>
-                <div class="flex justify-between border-b border-dashed border-[#857F72]/35 pb-1.5">
-                  <span class="text-[#857F72]">Lingkar Dada</span>
-                  <span class="font-semibold text-[#232321]">102 cm</span>
+                <div class="border-l-2 border-[#2F4A44]/40 pl-3">
+                  <p class="text-[11px] text-[#857F72]">Lebar Bahu</p>
+                  <p class="font-heading text-lg font-bold text-[#232321] tabular-nums mt-0.5">45 cm</p>
                 </div>
-                <div class="flex justify-between border-b border-dashed border-[#857F72]/35 pb-1.5">
-                  <span class="text-[#857F72]">Lebar Bahu</span>
-                  <span class="font-semibold text-[#232321]">45 cm</span>
+                <div class="border-l-2 border-[#2F4A44]/40 pl-3">
+                  <p class="text-[11px] text-[#857F72]">Panjang Lengan</p>
+                  <p class="font-heading text-lg font-bold text-[#232321] tabular-nums mt-0.5">61 cm</p>
                 </div>
-                <div class="flex justify-between">
-                  <span class="text-[#857F72]">Estimasi</span>
-                  <span class="font-semibold text-[#2F4A44]">6 hari kerja</span>
+                <div class="border-l-2 border-[#B5473A]/70 pl-3">
+                  <p class="text-[11px] text-[#857F72]">Estimasi Selesai</p>
+                  <p class="font-heading text-lg font-bold text-[#2F4A44] mt-0.5">6 hari</p>
                 </div>
               </div>
             </div>
 
-            <!-- Swatch kain kecil -->
-            <div class="relative z-10 flex items-center justify-between pt-3 border-t border-dashed border-[#857F72]/40">
+            <!-- Footer kartu: ringkas & modern -->
+            <div class="relative z-10 flex items-center justify-between pt-4 border-t border-dashed border-[#857F72]/35">
               <div class="flex items-center gap-2">
-                <span class="w-4 h-4 rounded-full bg-[#2F4A44] border border-[#232321]/20" title="Hijau Petrol"></span>
-                <span class="w-4 h-4 rounded-full bg-[#D4A24C] border border-[#232321]/20" title="Kuningan"></span>
-                <span class="w-4 h-4 rounded-full bg-[#B5473A] border border-[#232321]/20" title="Merah Bata"></span>
-                <span class="text-xs text-[#857F72] ml-1">Pilihan kain mitra</span>
+                <div class="flex -space-x-1">
+                  <span class="w-4 h-4 rounded-full bg-[#2F4A44] ring-2 ring-[#FAF6EE]" title="Hijau Petrol"></span>
+                  <span class="w-4 h-4 rounded-full bg-[#D4A24C] ring-2 ring-[#FAF6EE]" title="Kuningan"></span>
+                  <span class="w-4 h-4 rounded-full bg-[#B5473A] ring-2 ring-[#FAF6EE]" title="Merah Bata"></span>
+                </div>
+                <span class="text-xs text-[#857F72]">Linen Rami · 3 pilihan warna</span>
               </div>
-              <span class="inline-flex items-center gap-1.5 text-xs font-medium text-[#2F4A44]">
-                <SewingIcons name="scissors" size-class="w-4 h-4 text-[#D4A24C]" />
-                Garansi Revisi 7 Hari
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#2F4A44]">
+                <SewingIcons name="scissors" size-class="w-3.5 h-3.5 text-[#D4A24C]" />
+                Revisi Gratis 7 Hari
               </span>
             </div>
           </div>
