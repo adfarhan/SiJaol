@@ -10,9 +10,12 @@
   },
   "dependencies": {
     "@vitejs/plugin-vue": "latest",
+    "lucide-vue-next": "latest",
     "vite": "latest",
-    "vue": "latest",
-    "lucide-vue-next": "latest"
+    "vue": "latest"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
 }
